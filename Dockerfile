@@ -1,4 +1,4 @@
-FROM ghcr.io/entropia/mediawiki-extension-bundle-base:REL1_47@sha256:412cc85861c7a615b10fb2ee690872530197c440b3b6f4331ae289234a45ab69 AS extension-base
+FROM ghcr.io/entropia/mediawiki-extension-bundle-base:REL1_47@sha256:f9909eee63de5c4f40453b400b371e0848bee797e66385187e94948dd7db92bb AS extension-base
 
 FROM mediawiki:1.47@sha256:225096fc716bd4f7be0b3095f3c1ba0a824555aa12612e9e7289358ae6d9f7ad
 RUN a2enmod remoteip rewrite
