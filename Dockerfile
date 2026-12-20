@@ -20,4 +20,6 @@ COPY --from=mediawiki-base /var/www/html/extensions /var/www/html/extensions
 COPY --from=mediawiki-base /var/www/html/skins /var/www/html/skins
 COPY --from=mediawiki-base /var/www/html/vendor /var/www/html/vendor
 
+RUN sed -i 's@"guzzlehttp/guzzle": "7.17.0"@"guzzlehttp/guzzle": "7.18.0"@g' composer.json
+
 RUN chown -R www-data:65534 . && chmod -R 0550 .
