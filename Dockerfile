@@ -1,5 +1,5 @@
 FROM ghcr.io/entropia/mediawiki-extension-bundle-base:REL1_47@sha256:6692439b530a0c3fa1138ef1546f5d1a7d22acbcc2a8a29f71b717ce7861d8d5 AS extension-base
-FROM composer:2.11.4@sha256:d301f89c4b4af25be5c735b80cac42e3caaa06c638006b10fa81ab39c4d92646 AS composer
+FROM composer:2.11.4@sha256:e9b7acaf51666397cca0df2e570b7e1bf01a3bb8154737244025b6e215baaa0e AS composer
 FROM mediawiki:1.47@sha256:e2e3e9db737b3a24720bd381ebcca2952b211a1637f32a546e426ff4af40efae AS mediawiki-base
 
 COPY --from=composer /usr/bin/composer /usr/bin/composer
