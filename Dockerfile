@@ -1,4 +1,4 @@
-FROM ghcr.io/entropia/mediawiki-extension-bundle-base:REL1_47@sha256:6692439b530a0c3fa1138ef1546f5d1a7d22acbcc2a8a29f71b717ce7861d8d5 AS extension-base
+FROM ghcr.io/entropia/mediawiki-extension-bundle-base:REL1_47@sha256:1c026995b8ffaf0b652812a5a482e31724d6eab39b00e6e92b92706a60856302 AS extension-base
 FROM composer:2.11.4@sha256:e9b7acaf51666397cca0df2e570b7e1bf01a3bb8154737244025b6e215baaa0e AS composer
 FROM mediawiki:1.47@sha256:6d864b91c32430983e5fd0f3167f35615f437fb7ccef8a525bc22ef566256de0 AS mediawiki-base
 
